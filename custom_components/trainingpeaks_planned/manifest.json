@@ -1,0 +1,11 @@
+{
+  "domain": "trainingpeaks_planned",
+  "name": "TrainingPeaks Planned Workouts",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/johnkeller101/ha-trainingpeaks",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/johnkeller101/ha-trainingpeaks/issues",
+  "version": "0.1.0"
+}

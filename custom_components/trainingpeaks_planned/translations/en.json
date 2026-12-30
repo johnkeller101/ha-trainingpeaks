@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect TrainingPeaks",
+        "description": "Sign in at app.trainingpeaks.com, open the browser's developer tools, find the cookie named Production_tpAuth and paste its value. It is stored only in this Home Assistant.",
+        "data": {
+          "cookie": "Production_tpAuth cookie"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in to TrainingPeaks again",
+        "description": "Sign in at app.trainingpeaks.com, open the browser's developer tools, find the cookie named Production_tpAuth and paste its value. It is stored only in this Home Assistant.",
+        "data": {
+          "cookie": "Production_tpAuth cookie"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "TrainingPeaks did not accept that cookie.",
+      "cannot_connect": "Could not reach TrainingPeaks."
+    },
+    "abort": {
+      "already_configured": "This account is already set up.",
+      "reauth_successful": "Signed in again.",
+      "unique_id_mismatch": "That cookie belongs to a different account."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Refresh settings",
+        "data": {
+          "scan_minutes": "Check TrainingPeaks every"
+        }
+      }
+    }
+  }
+}
